@@ -4,4 +4,6 @@
 # Software Installed as below with screenshots:
 
 * ## Github: Version Control Web based tool to manage versions of software
+* ## Github Desktop: 
+* ## Intellij: 
 
