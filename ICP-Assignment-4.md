@@ -17,4 +17,12 @@ Now model is trained using **AdadeltaOptimizer** for the next run:
 
 Accuracy is dropped drastically to very low value as shown in screenshot:
 
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%204/MNIST_CNN/Images/Adadelta.PNG)
 
+Also tensorboard board for tasks:
+
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%204/MNIST_CNN/Images/Tensorboard.PNG)
+
+
+Code is at following location:
+[Source Code](https://github.com/priyankag110/CS5542_Big-Data-analytics/tree/master/ICP%204/MNIST_CNN)
