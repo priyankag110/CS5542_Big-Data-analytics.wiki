@@ -17,4 +17,12 @@
 
 •Similarity measure using Euclidean distance
 
+## Implementation:
+
+* Tried running K means clustering on question answer data from our project and concatenated question answer pair.
+
+### output screenshot:
+
+ 
+
 
