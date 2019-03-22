@@ -51,6 +51,19 @@ NMI score is shown below:
 ![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%208/images/Figure_3.png)
 ![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%208/images/Output.PNG)
 
+### Using CountVectorizer:
+By changing hyperparameters as shown below and instead of using tfidf using **countvectorizer** NMI score is improved.
+
+```
+learning_rate = 0.0018  # ---------- The learning rate.
+stop_learning = 1.15 # --------------------- The stop learning point.
+```
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%208/images/Figure_1count.png)
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%208/images/Figure_2count.png)
+
+## NMI Score:
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%208/images/Figure_3count.png)
+
 
 
 
