@@ -23,6 +23,7 @@ Following are the 20 categories present:
 ![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%208/images/Categories.PNG)
 
 Number of categories are increased to 5 now.
+### 'comp.graphics', 'rec.sport.baseball', 'talk.politics.guns', 'sci.crypt', 'talk.religion.misc'
 
 ```
 def read_NewsGroup_data(similarity):
