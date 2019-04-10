@@ -88,6 +88,14 @@ Updated Code from 2 Layers to create 3 Layers
 
 ![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%209/images/Graph3.PNG)
 
+## Using 3 Generator/Recognizer Layers and 300 neurons in each layer:
+
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%209/images/output2.PNG)
+
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%209/images/graph21.png)
+
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%209/images/graph22.png)
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%209/images/graph23.png)
 
 
 
