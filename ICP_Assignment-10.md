@@ -80,6 +80,42 @@ Following are the results for project data:
 ![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%2010/images/output1.PNG)
 
 
+```
+Predicting test image : trail as path
+(1.0,3)
+(0.0,3)
+(3.0,3)
+(3.0,3)
+(3.0,3)
+(3.0,1)
+(2.0,1)
+(1.0,1)
+(1.0,1)
+(3.0,1)
+(0.0,2)
+(0.0,2)
+(1.0,2)
+(2.0,2)
+(2.0,2)
+(1.0,0)
+(0.0,0)
+(0.0,0)
+(1.0,0)
+(2.0,0)
+accuracy
+0.45
+ |=================== Confusion matrix ==========================
+2.0  2.0  1.0  0.0  
+0.0  2.0  1.0  2.0  
+2.0  1.0  2.0  0.0  
+1.0  1.0  0.0  3.0  
+0.45
+
+```
+
+
+
+
 
 
 
