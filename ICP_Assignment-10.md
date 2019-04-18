@@ -77,6 +77,8 @@ object IPSettings {
 
 Following are the results for project data:
 
+![](https://github.com/priyankag110/CS5542_Big-Data-analytics/blob/master/ICP%2010/images/output1.PNG)
+
 
 
 
